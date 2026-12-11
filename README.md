@@ -71,6 +71,8 @@ app/                  Python 应用入口、命令和 HTTP 服务
   mutations.py        在同一事务内执行领域操作和重新发布
   feedback.py        曝光与反馈登记
   journal.py         幂等回执和审计事件
+  observability.py   版次成效汇总与观测水位缓存
+  handover.py        交班机动席支援建议与精确办结率差
   domain/            本业务查询、写入规则与演示数据
     contracts.py    项目约定、演示数据和可用操作
     engine.py       在线检索、推荐或答案选择

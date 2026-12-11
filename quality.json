@@ -118,6 +118,23 @@
         "tests/test_domain.py::GuardTests.test_missing_guard_defaults_to_control",
         "tests/test_domain.py::GuardTests.test_scope_and_dirty_identifier"
       ]
+    },
+    {
+      "name": "交班支援与办结率精度",
+      "paths": [
+        "app/handover.py",
+        "app/observability.py"
+      ],
+      "tests": [
+        "tests/test_handover.py::HandoverTests.test_rate_delta_is_exact_and_recommends_previous",
+        "tests/test_handover.py::HandoverTests.test_pending_receipt_visible_then_settled_by_completion",
+        "tests/test_handover.py::HandoverTests.test_abandoned_receipt_keeps_support_on_previous",
+        "tests/test_handover.py::HandoverTests.test_interrupted_retry_does_not_double_count_completion",
+        "tests/test_handover.py::HandoverTests.test_late_receipt_stays_with_original_generation",
+        "tests/test_handover.py::HandoverTests.test_only_calls_with_materials_count_as_receptions",
+        "tests/test_handover.py::HandoverTests.test_backfill_never_produces_mixed_snapshots",
+        "tests/test_handover.py::HandoverTests.test_eight_desks_p95_latency_stays_within_20ms"
+      ]
     }
   ],
   "pitfalls": [

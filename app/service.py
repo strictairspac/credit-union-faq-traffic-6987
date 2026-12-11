@@ -13,6 +13,7 @@ class CatalogService:
     def __init__(self, database):
         self.store = Store(database)
         self.store.initialize()
+        self.measurements_cache = observability.MeasurementsCache()
 
     def seed(self):
         with self.store.transaction(write=True) as db:
@@ -69,7 +70,7 @@ class CatalogService:
     def measurements(self, actor, generation):
         actor.require("audit")
         with self.store.transaction() as db:
-            return observability.measurements(db, generation)
+            return observability.measurements(db, generation, self.measurements_cache)
 
     def add_feedback(self, actor, payload):
         actor.require("feedback")
