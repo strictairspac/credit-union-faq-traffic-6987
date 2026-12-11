@@ -1,0 +1,17 @@
+{
+  "command": "verify_window",
+  "expected_generation": 1,
+  "payload": {
+    "guard_version": 1,
+    "docket": "week-13",
+    "start": 0,
+    "end": 10080,
+    "control_exposed": 100,
+    "control_complaints": 1,
+    "guided_exposed": 100,
+    "guided_complaints": 12,
+    "edition": 1,
+    "reviewer": "desk-7",
+    "verification": "deduplicated-households"
+  }
+}
